@@ -6,8 +6,7 @@ Static product website for DiskLoom, deployed to GitHub Pages from `main`.
 
 DiskLoom is published at `https://michelpicker.gumroad.com/l/diskloom` with a
 signed and notarized DMG, a 14-day in-app trial, current screenshots, and a
-EUR 39 one-time license for up to three Mac activations. The launch campaign
-offers the first 100 licenses for EUR 29 through the `LAUNCH29` offer code.
+EUR 39 one-time license for up to three Mac activations. There is no discount campaign.
 
 The `learn/` directory contains public drive and backup health guides. Reusable
 Product Hunt, affiliate, and social launch copy lives in `marketing/`. Run

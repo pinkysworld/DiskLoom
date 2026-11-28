@@ -6,7 +6,7 @@ Your Mac can have a healthy SSD and an unusable backup at the same time.
 
 DiskLoom combines drive condition and Time Machine readiness, then tells you the next useful action. Read-only, local-first, and built for macOS.
 
-Launch price: EUR 29 for the first 100 licenses.
+Price: EUR 39 one-time.
 https://minh.systems/DiskLoom/
 
 ## 2. SSD health

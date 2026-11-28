@@ -5,8 +5,8 @@
 - Product name: DiskLoom
 - Tagline: Drive health and backup readiness for your Mac
 - Website: https://minh.systems/DiskLoom/
-- Gumroad: https://michelpicker.gumroad.com/l/diskloom?offer_code=LAUNCH29
-- Launch offer: EUR 29 for the first 100 licenses, then EUR 39
+- Gumroad: https://michelpicker.gumroad.com/l/diskloom
+- Price: EUR 39 one-time
 - Topics: Mac, Productivity, Privacy, Developer Tools
 
 ## Description
@@ -29,7 +29,7 @@ It monitors native Apple NVMe health, supported SATA and external SMART data, te
 
 The important design rule is that unknown never becomes healthy. Some USB bridges expose SMART on Windows but block command passthrough on macOS. DiskLoom explains that limitation instead of inventing certainty.
 
-Everything is read-only and drive telemetry stays on the Mac. A 14-day trial is included, and the launch license is EUR 29 for up to three Macs.
+Everything is read-only and drive telemetry stays on the Mac. A 14-day trial is included, and the license is EUR 39 for up to three Macs.
 
 I would especially value feedback on the protection overview and whether the recommended actions feel clear enough without requiring SMART expertise.
 
@@ -45,7 +45,6 @@ I would especially value feedback on the protection overview and whether the rec
 
 - Publish at 12:01 AM Pacific when the maker can remain available.
 - Use the direct DiskLoom website as the primary URL.
-- Add the launch offer in Product Hunt's promo field.
 - Post the maker comment immediately after launch.
 - Respond to every substantive question with technical honesty.
 - Share the launch link with existing users and affiliates without asking for artificial votes.
@@ -53,4 +52,4 @@ I would especially value feedback on the protection overview and whether the rec
 
 ## Suggested Product Hunt promo
 
-Launch price: EUR 29 instead of EUR 39 for the first 100 licenses. Includes a 14-day trial, three Mac activations, and all DiskLoom 1.x updates.
+Price: EUR 39. Includes a 14-day trial, three Mac activations, and all DiskLoom 1.x updates.

@@ -5,7 +5,7 @@
 - Commission: 20% per referred sale
 - Signup: https://michelpicker.gumroad.com/affiliates
 - Product: https://minh.systems/DiskLoom/
-- Launch price: EUR 29 for the first 100 licenses
+- Price: EUR 39 one-time
 - Regular price: EUR 39
 - License: one person, up to three Macs
 - Trial: 14 days
@@ -40,7 +40,7 @@ I thought DiskLoom might fit your coverage of Mac storage, backups, or data prot
 
 DiskLoom combines internal Apple NVMe health, supported SMART diagnostics, one-year trends, and Time Machine readiness in one read-only Mac app. Its main difference is transparency: when macOS or a USB bridge blocks SMART telemetry, it reports the result as unknown instead of pretending the drive is healthy.
 
-There is a 14-day trial, the launch license is EUR 29 for up to three Macs, and the affiliate program pays 20% per referred sale.
+There is a 14-day trial, the license is EUR 39 for up to three Macs, and the affiliate program pays 20% per referred sale.
 
 Product and demos: https://minh.systems/DiskLoom/
 Affiliate signup: https://michelpicker.gumroad.com/affiliates

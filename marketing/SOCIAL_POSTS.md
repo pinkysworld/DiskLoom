@@ -37,6 +37,6 @@ https://minh.systems/DiskLoom/
 
 I built DiskLoom because Mac drive tools often lead with raw SMART tables instead of the answer people need: Is my data at risk, is my backup ready, and what should I do?
 
-DiskLoom is now available with a 14-day trial. The first 100 licenses are EUR 29 and cover up to three Macs.
+DiskLoom is now available with a 14-day trial. A license costs EUR 39 and covers up to three Macs.
 
 https://minh.systems/DiskLoom/
